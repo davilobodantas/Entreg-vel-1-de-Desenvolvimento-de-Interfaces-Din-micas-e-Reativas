@@ -2,7 +2,7 @@
 
 Primeira aplicação React, criada com **Vite** (template React). O projeto pratica JSX, componentização, props, Fragments e renderização de listas.
 
-🔗 **Repositório:** `COLE-AQUI-O-LINK-DO-SEU-REPOSITORIO-NO-GITHUB`
+🔗 **Repositório:** https://github.com/davilobodantas/Entreg-vel-1-de-Desenvolvimento-de-Interfaces-Din-micas-e-Reativas.git
 
 ## Como executar
 
