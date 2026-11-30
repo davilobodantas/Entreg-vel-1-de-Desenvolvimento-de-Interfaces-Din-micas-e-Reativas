@@ -1,0 +1,12 @@
+.header {
+  background: var(--destaque);
+  color: #fff;
+  padding: 2rem 1.25rem;
+}
+
+.header__titulo {
+  max-width: 960px;
+  margin: 0 auto;
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  line-height: 1.2;
+}

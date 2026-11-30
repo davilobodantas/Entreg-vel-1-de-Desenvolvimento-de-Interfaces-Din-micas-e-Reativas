@@ -1,0 +1,23 @@
+.card {
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-left: 4px solid var(--destaque);
+  border-radius: 6px;
+  padding: 1.1rem 1.25rem;
+}
+
+.card__categoria {
+  font-size: 0.8rem;
+  color: var(--destaque);
+  font-weight: 600;
+}
+
+.card__titulo {
+  margin: 0.25rem 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.card__descricao {
+  margin: 0;
+  color: var(--texto-suave);
+}

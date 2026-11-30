@@ -1,0 +1,22 @@
+.conteudo {
+  flex: 1;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.conteudo h2 {
+  margin: 2.5rem 0 1rem;
+  font-size: 1.35rem;
+}
+
+.conteudo h2:first-child {
+  margin-top: 0;
+}
+
+.grade-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}

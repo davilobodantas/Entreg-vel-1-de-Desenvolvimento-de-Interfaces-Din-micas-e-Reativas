@@ -1,0 +1,27 @@
+:root {
+  --fundo: #f6f7f4;
+  --superficie: #ffffff;
+  --texto: #1d2a2a;
+  --texto-suave: #5b6b6b;
+  --destaque: #0f6b5c;
+  --destaque-escuro: #0a4a40;
+  --borda: #d9dfdb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--texto);
+  background: var(--fundo);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
